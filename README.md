@@ -35,7 +35,7 @@ npm run unpack       # pull compendium edits made in Foundry back into src/packs
 | **Survival Kit** (p. 3) | **Short Downtime → Eat from Survival Kit**: a usage check for the kit, then the Survival Die rises one size on its highest face (an empty one becomes d4). |
 | **City downtime** (p. 3) | No lifestyles, so city activities don't need one. The clinic, Refresh kits and Socialize are gone, and so are the Sell buttons (no markets). Day of rest and projects remain; training with Karma works as usual. |
 | **Bestiary** (p. 4) | Zombie Citizen, Zombie Security Guard (with a Bulletproof Vest and a Reloading Kit one size up) and Wolf or Wild Dog. |
-| **No Drain Die** | There are no powers, so the sheet never shows the Drain Die, and the module turns off the core's **Show Drain Die** setting (Sentius and Edgeliner turn it on, and it stays on in a world that used them). |
+| **Power and Drain Die** | Core rules since core 0.6.0 (core rules v0.12): every character has the Power attribute and a Drain Die, even though Z-World itself has no Power skills or powers. |
 | **Gear** | Unchanged: use the core's compendiums. Starting gear is bought with the Resource Die as usual. |
 
 ## Compendiums

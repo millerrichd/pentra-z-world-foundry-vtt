@@ -22,14 +22,6 @@ export class ZWorldCharacterSheet extends PentraCharacterSheet {
   };
 
   /** @override */
-  async _prepareContext(options) {
-    const context = await super._prepareContext(options);
-    // Z-World has no powers, so no Drain Die, whatever the world setting says.
-    context.showDrain = false;
-    return context;
-  }
-
-  /** @override */
   _onRender(context, options) {
     super._onRender(context, options);
     this.#addSurvivalDie();
